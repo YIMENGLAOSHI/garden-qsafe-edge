@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-10 · 15 次提交 · **千界花园 I3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-qsafe-edge/commits/main) · **千界花园 I3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 对「QRNG + 后量子密码（PQC） + NPU」边缘一体机（文档第三层外挂）做选型与延迟/成本决策模型：输入全部带来源分级（A/B/C），C 级媒体推演禁止进入结论。
 
@@ -58,7 +58,7 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-entropy-protocol](https://github.com/yimeng2026/garden-entropy-protocol) | QRNG 上游判据 |
-| [garden-archive-decision](https://github.com/yimeng2026/garden-archive-decision) | 决策模式共享 |
+| [garden-entropy-protocol](https://github.com/YIMENGLAOSHI/garden-entropy-protocol) | QRNG 上游判据 |
+| [garden-archive-decision](https://github.com/YIMENGLAOSHI/garden-archive-decision) | 决策模式共享 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
